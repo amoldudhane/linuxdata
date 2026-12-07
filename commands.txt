@@ -1,0 +1,14 @@
+pwd
+ls
+touch
+awk
+mkdir
+rm
+rmdir
+grep
+find
+ifconfig
+whoami
+who
+cut
+
